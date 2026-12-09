@@ -92,6 +92,9 @@ jobs:
           role-session-name: feature-deployment
           role-duration-seconds: 3600
           role-skip-session-tagging: true
+      
+      - name: Debug OIDC claims
+        uses: github/actions-oidc-debugger@v1
 
       - name: Deploy to feature stack in the testing account
         shell: bash
